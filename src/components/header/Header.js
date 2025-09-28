@@ -27,16 +27,13 @@ function Header() {
           <li>
             <a href="#skills">Skills</a>
           </li>
-          <li>
-            <a href="#education">Education</a>
-          </li>
           {exp === true && (
             <li>
               <a href="#experience">Experiences</a>
             </li>
           )}
           <li>
-            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
           </li>
           <li>
             <a href="#publications">Publications</a>

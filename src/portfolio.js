@@ -5,7 +5,7 @@ const greeting = {
   username: "Amudhan Manisekaran",
   title: "Hello, I'm Amudhan",
   subTitle: emoji("Software Engineer II at Indeed.com"),
-  sub2: emoji("Full-Stack developer with 3 years of experience in managing stakeholders and building customer-facing web applications."),
+  sub2: emoji("Full-Stack Software Engineer with 4 years of experience building scalable, high-impact web applications and AI-driven solutions."),
   resumeLink: "https://drive.google.com/file/d/1ckW_eQ1seubxXgnvpNbUHEYH5d5AwX6Y/view?usp=sharing"
 };
 
@@ -21,17 +21,13 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "What skills do I have",
   skills: [
-    emoji("🔹 Develop highly interactive web applications"),
-    emoji("🔹 Manage stakeholders, brainstorm practical solutions to meet their needs, and implement the best course of action"),
-    emoji("🔹 Integration of third party services such as AWS")
+    emoji("🔹 Built scalable web applications and AI-driven pipelines that drive traffic, reduce costs, and deliver measurable business value."),
+    emoji("🔹 Led initiatives impacting millions of users and 1.5M companies, from AI-generated content to analytics systems, improving engagement and efficiency."),
+    emoji("🔹 Mentor junior engineers and collaborate cross-functionally to deliver robust solutions while fostering team growth and knowledge sharing.")
   ],
 
 
   softwareSkills: [
-    {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
-    },
     {
       skillName: "java",
       fontAwesomeClassname: "fab fa-java"
@@ -45,40 +41,16 @@ const skillsSection = {
       fontAwesomeClassname: "fab fa-js"
     },
     {
-      skillName: "nodejs",
-      fontAwesomeClassname: "fab fa-node"
-    },
-    {
       skillName: "aws",
       fontAwesomeClassname: "fab fa-aws"
     },
     {
-      skillName: "graphql",
-      fontAwesomeClassname: "fab fa-codepen"
-    },
-    {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
-    },
-    {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
-    },
-    {
-      skillName: "bootstrap",
-      fontAwesomeClassname: "fab fa-bootstrap"
-    },
-    {
-      skillName: "git",
-      fontAwesomeClassname: "fab fa-git"
-    },
-    {
-      skillName: "sql-database",
+      skillName: "mongodb",
       fontAwesomeClassname: "fas fa-database"
     },
     {
-      skillName: "adobe creative suite",
-      fontAwesomeClassname: "fas fa-cloud"
+      skillName: "python",
+      fontAwesomeClassname: "fab fa-python"
     }
   ]
 };
@@ -115,23 +87,7 @@ const educationInfo = {
 
 // Your top 3 proficient stacks/tech experience
 
-const techStack = {
-  viewSkillBars: true, 
-  experience: [
-    {
-      Stack: "Full Stack Development",
-      progressPercentage: "85%"
-    },
-    {
-      Stack: "Python Programming",  
-      progressPercentage: "75%"  
-    },
-    {
-      Stack: "Amazon Web Services",
-      progressPercentage: "65%"
-    }
-  ]
-};
+const techStack = {};
 
 
 const workExperiences = {
@@ -141,40 +97,38 @@ const workExperiences = {
       role: "Software Engineer II",
       company: "Indeed.com",
       companylogo: require("./assets/images/indeedLogo.png"),
-      date: "Jul 2021 - Present",
+      date: "Apr 2024 - Present",
       descBullets: [
-        "Contributing to the continuous development and maintenance of Indeed Career Guide, a blog website hosting 130k+ articles in 23 international sites across nine languages, and receiving 3M visitors/day.",
-        "Collaborating with SEO Product Managers mapping out strategies to scale organic traffic and improve user experience.",
-        "Designed and implemented an end-to-end pipeline for content generation using AI, saving $7.5M in production costs.",
-        "Built multiple link modules, resulting in a 300k increase in organic traffic sessions per quarter.",
-        "Developed a multi-locale paginated site directory to surface all the 130k+ articles in the Google search index.",
-        "Implemented webpages for 200+ subject matter experts, to increase the Career Guide’s trustworthiness and reliability."
+        "Contributed to a major company-wide architectural modernization effort - addressing long-standing limitations in how company ownership is managed and implementing an efficient and scalable permissions-based model.",
+        "Re-architected processes, reducing 16K client success hours and saving $460K annually through automation.",
+        "Built and launched the Company Page Analytics System, providing 1.5M companies with visibility into job seeker engagement through comprehensive metrics such as Brand Impressions, Profile Views, and Follower Trends.",
+        "Mentored two junior engineers through pair programming and best-practice coaching, boosting team productivity."
       ]
     },
     {
-      role: "Software Development Engineer Intern",
-      company: "Opportunity Hack",
-      companylogo: require("./assets/images/opphackLogo.png"),
-      date: "May 2020 - August 2020",
+      role: "Software Engineer I",
+      company: "Indeed.com",
+      companylogo: require("./assets/images/indeedLogo.png"),
+      date: "Jul 2022 - Apr 2024",
       descBullets: [
-        "Developed opportunityhack.io, a full-stack web application to showcase software solutions built by Opportunity Hack.",
-        "Resolved issues causing site crashes, elevating uptime to 99%. Efforts were key to a 37% increase in daily traffic.",
-        "Improved navigation by creating dynamic media sections, introducing live dashboards, and adding social media plugins.",
-        "Ensured technical feasibility and optimum functioning of design features that accelerated load time by 20%."
+        "Spearheaded the development of Indeed’s AI-driven content pipeline using OpenAI to write Career Advice articles.",
+        "Published 10K+ articles through this system, driving 500K+ quarterly visits and delivering $16M in cost savings.",
+        "Launched a high-performance service (>20M daily calls) to link articles across Indeed, driving 5.1% more unique users.",
+        "Proactively facilitated weekly triage and bi-weekly retros with stakeholders, improving alignment and delivery efficiency."
       ]
     },
     {
-      role: "Software Developer Intern",
-      company: "AES Technologies",
-      companylogo: require("./assets/images/aesLogo.png"),
-      date: "December 2018 – June 2019",
+      role: "Software Developer",
+      company: "Indeed.com",
+      companylogo: require("./assets/images/indeedLogo.png"),
+      date: "Jul 2021 - Jul 2022",
       descBullets: [
-        "Designed and implemented AI-Cop, an artificially intelligent traffic violation detection and management system.",
-        "Built the visual recognition system using Computer Vision techniques to detect violators and extract vehicle information.",
-        "Developed a novel Machine Learning model for Optical Character Recognition and achieved 96% accuracy for text recognition in license plates which is 20% more accurate than the model which was being used previously.",
-        "Re-trained models with a set of 100,000 high-resolution vehicle images to improve classification accuracy to 98%."
+        "Contributed to the development of Career Guide, a blog site hosting 150K+ articles, receiving 3M daily visitors.",
+        "Built multiple SEO link modules across various Indeed platforms, driving +300K quarterly organic traffic sessions.",
+        "Designed and deployed a fault-tolerant fallback system for thumbnails and banner images, improving site reliability.",
+        "Implemented a data backup solution to safeguard content during disaster recovery events, ensuring business continuity."
       ]
-    },
+    }
   ]
 };
 
@@ -251,8 +205,8 @@ const bigProjects = {
       fontAwesomeClassname: "fas fa-futbol"
     },
     {
-      hobbyName: "art",
-      fontAwesomeClassname: "fas fa-paint-brush"
+      hobbyName: "tennis",
+      fontAwesomeClassname: "fas fa-baseball-ball"
     },
     {
       hobbyName: "travel",
@@ -274,12 +228,12 @@ const pubSection = {
     {
       url: "http://www.proteusresearch.org/gallery/pj-2657-44-f.pdf",
       title: "Cluster Based Routing for Wireless Sensor Networks",
-      description: "In this paper, an algorithm for finding a cluster-based routing for communication in WSN using closeness centrality measure is proposed."
+      description: "An algorithm for finding a cluster-based routing for communication in WSN using Closeness Centrality."
     },
     {
       url: "http://www.ijesi.org/papers/Vol(7)i9/Version-2/G0709026167.pdf",
       title: "Graph Theory Based Software Clustering Algorithm",
-      description: "In this paper, a novel graph theory based clustering algorithm to group data entities is proposed."
+      description: "A novel graph theory based clustering algorithm to group data entities."
     }
   ]
 };

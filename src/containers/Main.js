@@ -5,7 +5,6 @@ import Skills from "./skills/Skills";
 import StackProgress from "./skillProgress/skillProgress";
 import WorkExperience from "./workExperience/WorkExperience";
 import StartupProject from "./StartupProjects/StartupProject";
-import Project from "./achievement/Achievement";
 import Footer from "../components/footer/Footer";
 import Publications from "./publications/Publication"
 import Education from "./education/Education";
@@ -41,7 +40,6 @@ export default class Main extends Component {
           <WorkExperience />
           <Education />
           <StackProgress />
-          <Project />
           <Publications />
           <StartupProject />
           <Profile />
