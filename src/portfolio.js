@@ -4,8 +4,8 @@ const greeting = {
   /* Your Summary And Greeting Section */
   username: "Amudhan Manisekaran",
   title: "Hello, I'm Amudhan",
-  subTitle: emoji("Software Engineer II at Indeed.com"),
-  sub2: emoji("Full-Stack Software Engineer with 4 years of experience building scalable, high-impact web applications and AI-driven solutions."),
+  subTitle: emoji("Software Engineer II at Indeed"),
+  sub2: emoji("5+ years of experience architecting high-scale distributed systems, AI/LLM pipelines, and analytics."),
   resumeLink: "https://drive.google.com/file/d/1ckW_eQ1seubxXgnvpNbUHEYH5d5AwX6Y/view?usp=sharing"
 };
 
@@ -21,37 +21,25 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "What skills do I have",
   skills: [
-    emoji("🔹 Built scalable web applications and AI-driven pipelines that drive traffic, reduce costs, and deliver measurable business value."),
-    emoji("🔹 Led initiatives impacting millions of users and 1.5M companies, from AI-generated content to analytics systems, improving engagement and efficiency."),
-    emoji("🔹 Mentor junior engineers and collaborate cross-functionally to deliver robust solutions while fostering team growth and knowledge sharing.")
+    emoji("🔹 Architect high-scale distributed systems, from services handling 20M+ daily API calls to migrations of 22M+ records."),
+    emoji("🔹 Build AI/LLM-powered products, including AI chat, personalized email campaigns, and automated content pipelines that saved $5M."),
+    emoji("🔹 Mentor junior engineers through code reviews and architecture deep-dives to elevate team performance.")
   ],
 
-
+  // Each skill uses either a Font Awesome 5 class (fontAwesomeClassname)
+  // or an SVG logo from src/assets/icons (icon)
   softwareSkills: [
-    {
-      skillName: "java",
-      fontAwesomeClassname: "fab fa-java"
-    },
-    {
-      skillName: "reactjs",
-      fontAwesomeClassname: "fab fa-react"
-    },
-    {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
-    },
-    {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "mongodb",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
-    }
+    { skillName: "Java", fontAwesomeClassname: "fab fa-java" },
+    { skillName: "Python", fontAwesomeClassname: "fab fa-python" },
+    { skillName: "JavaScript", fontAwesomeClassname: "fab fa-js" },
+    { skillName: "TypeScript", icon: require("./assets/icons/typescript.svg") },
+    { skillName: "React", fontAwesomeClassname: "fab fa-react" },
+    { skillName: "Node.js", fontAwesomeClassname: "fab fa-node-js" },
+    { skillName: "Spring Boot", icon: require("./assets/icons/springboot.svg") },
+    { skillName: "MongoDB", icon: require("./assets/icons/mongodb.svg") },
+    { skillName: "AWS", fontAwesomeClassname: "fab fa-aws" },
+    { skillName: "Docker", fontAwesomeClassname: "fab fa-docker" },
+    { skillName: "Kubernetes", icon: require("./assets/icons/kubernetes.svg") }
   ]
 };
 
@@ -65,21 +53,21 @@ const educationInfo = {
       logo: require("./assets/images/asuLogo.png"),
       subHeader: "Master of Science in Software Engineering",
       duration: "August 2019 - May 2021",
-      desc: "CGPA: 3.83/4.00",
+      desc: "GPA: 3.83/4.00",
       descBullets: [
-        "Served as a Technology Assistant Supervisor at University Technology Office, managing a team of Technology Assistants.",
-        "Served as an Instruction Aide: Math, assisting professors in 100 and 200 level Mathematics courses"
+        "Supervised a team of Technology Assistants at the University Technology Office.",
+        "Supported professors as an Instructional Aide for 100- and 200-level Mathematics courses."
       ]
     },
     {
       schoolName: "PSG College of Technology, India",
       logo: require("./assets/images/psgLogo.png"),
-      subHeader: "Bachelor of Engineering in Computer Science and Engineering",
+      subHeader: "Bachelor of Engineering in Computer Science",
       duration: "August 2015 - April 2019",
-      desc: "CGPA: 3.72/4.00",
+      desc: "GPA: 3.72/4.00",
       descBullets: [
-        "Served as the Secretary of Indutrial Interaction Forum, organizing various events and workshops",
-        "Served as the Graphic Designer of Higher Education Forum, making social media content and promotion material."
+        "Organized events and workshops as Secretary of the Industrial Interaction Forum.",
+        "Designed social media content and promotional material as Graphic Designer for the Higher Education Forum."
       ]
     }
   ]
@@ -95,38 +83,42 @@ const workExperiences = {
   experience: [
     {
       role: "Software Engineer II",
-      company: "Indeed.com",
+      company: "Indeed",
       companylogo: require("./assets/images/indeedLogo.png"),
       date: "Apr 2024 - Present",
+      desc: "Glassdoor team",
       descBullets: [
-        "Contributed to a major company-wide architectural modernization effort - addressing long-standing limitations in how company ownership is managed and implementing an efficient and scalable permissions-based model.",
-        "Re-architected processes, reducing 16K client success hours and saving $460K annually through automation.",
-        "Built and launched the Company Page Analytics System, providing 1.5M companies with visibility into job seeker engagement through comprehensive metrics such as Brand Impressions, Profile Views, and Follower Trends.",
-        "Mentored two junior engineers through pair programming and best-practice coaching, boosting team productivity."
+        "Led the end-to-end architecture and implementation of Glassdoor’s messaging system with an AI-chat experience for real-time company research, increasing job-seeker response rates by 20%.",
+        "Launched LLM-powered email campaigns with personalized role-fit summaries, boosting CTR by 17%.",
+        "Re-architected legacy company page ownership into a secure, permissions-based model to migrate 22M+ records, accelerating page claiming by 3× while saving $460K in annual support costs.",
+        "Built high-throughput MongoDB analytics pipelines that enable ~2M employers to monitor and track real-time job-seeker views, engagement trends, and interaction metrics across the platform.",
+        "Mentored 3 junior engineers via code reviews and architecture deep-dives to elevate team performance."
       ]
     },
     {
       role: "Software Engineer I",
-      company: "Indeed.com",
+      company: "Indeed",
       companylogo: require("./assets/images/indeedLogo.png"),
       date: "Jul 2022 - Apr 2024",
+      desc: "Career Guide team",
       descBullets: [
-        "Spearheaded the development of Indeed’s AI-driven content pipeline using OpenAI to write Career Advice articles.",
-        "Published 10K+ articles through this system, driving 500K+ quarterly visits and delivering $16M in cost savings.",
-        "Launched a high-performance service (>20M daily calls) to link articles across Indeed, driving 5.1% more unique users.",
-        "Proactively facilitated weekly triage and bi-weekly retros with stakeholders, improving alignment and delivery efficiency."
+        "Architected Indeed’s automated AI content pipeline to generate targeted Career Advice articles.",
+        "Scaled the content generation system to drive 500K+ organic views and save $5M in total costs.",
+        "Owned a distributed data pipeline synchronizing company-follower data for 12.5M entities with Glassdoor.",
+        "Designed a high-performance cross-platform linking service processing over 20M daily API calls."
       ]
     },
     {
       role: "Software Developer",
-      company: "Indeed.com",
+      company: "Indeed",
       companylogo: require("./assets/images/indeedLogo.png"),
       date: "Jul 2021 - Jul 2022",
+      desc: "Career Guide team",
       descBullets: [
-        "Contributed to the development of Career Guide, a blog site hosting 150K+ articles, receiving 3M daily visitors.",
-        "Built multiple SEO link modules across various Indeed platforms, driving +300K quarterly organic traffic sessions.",
-        "Designed and deployed a fault-tolerant fallback system for thumbnails and banner images, improving site reliability.",
-        "Implemented a data backup solution to safeguard content during disaster recovery events, ensuring business continuity."
+        "Engineered features for Career Guide, a high-traffic site hosting 150K+ articles and 3M daily users.",
+        "Built SEO modules across Indeed platforms, driving over 300K quarterly organic traffic sessions.",
+        "Implemented a fault-tolerant asset fallback system, significantly increasing overall site reliability.",
+        "Deployed an automated content data backup solution to ensure robust system business continuity."
       ]
     }
   ]
@@ -201,12 +193,12 @@ const bigProjects = {
   subtitle: "What I do to refresh and rejuvenate?",
   hobbiesList: [
     {
-      hobbyName: "football",
-      fontAwesomeClassname: "fas fa-futbol"
-    },
-    {
       hobbyName: "tennis",
       fontAwesomeClassname: "fas fa-baseball-ball"
+    },
+    {
+      hobbyName: "3D printing",
+      fontAwesomeClassname: "fas fa-cube"
     },
     {
       hobbyName: "travel",

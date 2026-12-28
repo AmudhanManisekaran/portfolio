@@ -36,9 +36,6 @@ function Header() {
             <a href="#education">Education</a>
           </li>
           <li>
-            <a href="#publications">Publications</a>
-          </li>
-          <li>
             <a href="#contact">Contact Me</a>
           </li>
         </ul>

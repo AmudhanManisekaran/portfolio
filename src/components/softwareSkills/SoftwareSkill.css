@@ -16,6 +16,17 @@
   color: #868e96;
 }
 
+/* SVG logos are used as a mask so they take the same colors as the font icons */
+.software-skill-svg {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  -webkit-mask: center / 0.875em no-repeat;
+  mask: center / 0.875em no-repeat;
+}
+
 .software-skill-inline > i:hover {
   color: #437fc7;
 }

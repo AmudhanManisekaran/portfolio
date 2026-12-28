@@ -1,0 +1,55 @@
+name: Publish portfolio
+
+# Builds the site and publishes it to the gh-pages branch, which GitHub Pages
+# serves. If the build fails, the live site is left as it was.
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-portfolio
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: |
+          # One dependency is locked to a GitHub repo; fetch it without SSH keys
+          git config --global url."https://github.com/".insteadOf "ssh://git@github.com/"
+          npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Build
+        run: npm run build
+        env:
+          # react-scripts 3 needs this on Node 17 and later
+          NODE_OPTIONS: --openssl-legacy-provider
+          # Don't block publishing on lint warnings
+          CI: "false"
+
+      - name: Publish to gh-pages
+        run: |
+          git fetch --depth=1 origin gh-pages
+          git worktree add --detach ../site FETCH_HEAD
+          cd ../site
+          git rm -rq .
+          cp -R "$GITHUB_WORKSPACE/build/." .
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Site is already up to date"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Publish ${GITHUB_SHA}"
+          git push origin HEAD:gh-pages
