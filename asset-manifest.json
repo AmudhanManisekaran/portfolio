@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.8c46e345.chunk.css",
-    "main.js": "/portfolio/static/js/main.f46d9085.chunk.js",
-    "main.js.map": "/portfolio/static/js/main.f46d9085.chunk.js.map",
+    "main.js": "/portfolio/static/js/main.3c70203b.chunk.js",
+    "main.js.map": "/portfolio/static/js/main.3c70203b.chunk.js.map",
     "runtime-main.js": "/portfolio/static/js/runtime-main.2cc18ca6.js",
     "runtime-main.js.map": "/portfolio/static/js/runtime-main.2cc18ca6.js.map",
     "static/js/2.f4017b35.chunk.js": "/portfolio/static/js/2.f4017b35.chunk.js",
     "static/js/2.f4017b35.chunk.js.map": "/portfolio/static/js/2.f4017b35.chunk.js.map",
     "index.html": "/portfolio/index.html",
-    "precache-manifest.41a08f38b4159683aec562bc584be39f.js": "/portfolio/precache-manifest.41a08f38b4159683aec562bc584be39f.js",
+    "precache-manifest.bcc9a2bd38f1a7a00cd3c2d9a7a8702f.js": "/portfolio/precache-manifest.bcc9a2bd38f1a7a00cd3c2d9a7a8702f.js",
     "service-worker.js": "/portfolio/service-worker.js",
     "static/css/main.8c46e345.chunk.css.map": "/portfolio/static/css/main.8c46e345.chunk.css.map",
     "static/media/index.css": "/portfolio/static/media/Montserrat-Regular.ee653992.ttf",
@@ -30,6 +30,6 @@
     "static/js/runtime-main.2cc18ca6.js",
     "static/js/2.f4017b35.chunk.js",
     "static/css/main.8c46e345.chunk.css",
-    "static/js/main.f46d9085.chunk.js"
+    "static/js/main.3c70203b.chunk.js"
   ]
 }
