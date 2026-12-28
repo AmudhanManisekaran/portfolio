@@ -39,7 +39,7 @@ export const jobs = [
   {
     role: "Software Engineer II",
     company: "Indeed",
-    team: "Glassdoor team",
+    team: "Glassdoor (Part of Indeed)",
     dates: "Apr 2024 - Present",
     logo: require("./assets/images/glassdoorLogo.png"),
     bannerColor: "#02a264", // Optional; defaults to the main color of the logo
