@@ -2,7 +2,7 @@
 import "./Greeting.css";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
-import { greeting } from "../../portfolio";
+import { profile } from "../../portfolio";
 import { Fade } from "react-reveal";
 import emoji from "react-easy-emoji";
 import StyleContext from "../../contexts/StyleContext";
@@ -19,7 +19,7 @@ export default function Greeting() {
                 className={isDark ? "dark-mode greeting-text" : "greeting-text"}
               >
                 {" "}
-                {greeting.title}{" "}
+                {emoji(profile.greeting)}{" "}
                 <span className="wave-emoji">{emoji("👋")}</span>
               </h1>
               <p
@@ -29,17 +29,17 @@ export default function Greeting() {
                     : "greeting-text-p subTitle"
                 }
               >
-                {greeting.subTitle}
+                {emoji(profile.headline)}
                 <br></br>
                 <br></br>
-                {greeting.sub2}
+                {emoji(profile.summary)}
               </p>
               <SocialMedia />
               <div className="button-greeting-div">
                 <Button
                   text="See my resume"
                   newTab={true}
-                  href={greeting.resumeLink}
+                  href={profile.resumeUrl}
                 />
               </div>
             </div>

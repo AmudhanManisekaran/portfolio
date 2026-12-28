@@ -22,11 +22,11 @@ export default function EducationCard({ school }) {
               ref={imgRef}
               className="education-roundedimg"
               src={school.logo}
-              alt={school.schoolName}
+              alt={school.name}
             />
           </div>
           <div className="education-card-right">
-            <h5 className="education-text-school">{school.schoolName}</h5>
+            <h5 className="education-text-school">{school.name}</h5>
             <div className="education-text-details">
               <h5
                 className={
@@ -35,19 +35,19 @@ export default function EducationCard({ school }) {
                     : "education-text-subHeader"
                 }
               >
-                {school.subHeader}
+                {school.degree}
               </h5>
               <p
                 className={`${
                   isDark ? "dark-mode" : ""
                 } education-text-duration`}
               >
-                {school.duration}
+                {school.dates}
               </p>
-              <p className="education-text-desc">{school.desc}</p>
+              <p className="education-text-desc">GPA: {school.gpa}</p>
               <div className="education-text-bullets">
                 <ul>
-                  <GetDescBullets descBullets={school.descBullets} />
+                  <GetDescBullets descBullets={school.highlights} />
                 </ul>
               </div>
             </div>

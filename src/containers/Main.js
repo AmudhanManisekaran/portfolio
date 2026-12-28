@@ -2,15 +2,14 @@ import React, { Component } from "react";
 import Header from "../components/header/Header";
 import Greeting from "./greeting/Greeting";
 import Skills from "./skills/Skills";
-import StackProgress from "./skillProgress/skillProgress";
 import WorkExperience from "./workExperience/WorkExperience";
-import StartupProject from "./StartupProjects/StartupProject";
+import Hobbies from "./hobbies/Hobbies";
 import Footer from "../components/footer/Footer";
 import Education from "./education/Education";
 import Top from "./topbutton/Top";
 import { StyleProvider } from "../contexts/StyleContext";
 import "./Main.css";
-import Profile from "./profile/Profile";
+import Contact from "./contact/Contact";
 
 export default class Main extends Component {
   constructor(props) {
@@ -38,9 +37,8 @@ export default class Main extends Component {
           <Skills />
           <WorkExperience />
           <Education />
-          <StackProgress />
-          <StartupProject />
-          <Profile />
+          <Hobbies />
+          <Contact />
           <Footer />
           <Top />
         </StyleProvider>

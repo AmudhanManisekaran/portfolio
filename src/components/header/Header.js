@@ -2,17 +2,16 @@ import React, { useContext } from "react";
 import Headroom from "react-headroom";
 import "./Header.css";
 import StyleContext from "../../contexts/StyleContext";
-import { greeting, workExperiences } from "../../portfolio";
+import { profile } from "../../portfolio";
 
 function Header() {
   const { isDark } = useContext(StyleContext);
-  const exp = workExperiences.viewExperiences;
   return (
     <Headroom>
       <header className={isDark ? "dark-menu header" : "header"}>
         <a href="#skills" className="logo">
           {/* <span className="grey-color"> &lt;</span> */}
-          <span className="logo-name">{greeting.username}</span>
+          <span className="logo-name">{profile.name}</span>
           {/* <span className="grey-color">/&gt;</span> */}
         </a>
         <input className="menu-btn" type="checkbox" id="menu-btn" />
@@ -27,11 +26,9 @@ function Header() {
           <li>
             <a href="#skills">Skills</a>
           </li>
-          {exp === true && (
-            <li>
-              <a href="#experience">Experiences</a>
-            </li>
-          )}
+          <li>
+            <a href="#experience">Experiences</a>
+          </li>
           <li>
             <a href="#education">Education</a>
           </li>

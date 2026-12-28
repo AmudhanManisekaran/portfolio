@@ -1,27 +1,27 @@
 import React from "react";
 import "./SoftwareSkill.css";
-import { skillsSection } from "../../portfolio";
+import { skills } from "../../portfolio";
 
 export default function SoftwareSkill() {
   return (
     <div>
       <div className="software-skills-main-div">
         <ul className="dev-icons">
-          {skillsSection.softwareSkills.map(skills => {
+          {skills.icons.map(skill => {
             return (
-              <li key={skills.skillName} className="software-skill-inline" name={skills.skillName}>
-                {skills.icon ? (
+              <li key={skill.name} className="software-skill-inline" name={skill.name}>
+                {skill.iconImage ? (
                   <i
                     className="software-skill-svg"
                     style={{
-                      WebkitMaskImage: `url("${skills.icon}")`,
-                      maskImage: `url("${skills.icon}")`
+                      WebkitMaskImage: `url("${skill.iconImage}")`,
+                      maskImage: `url("${skill.iconImage}")`
                     }}
                   ></i>
                 ) : (
-                  <i className={skills.fontAwesomeClassname}></i>
+                  <i className={skill.iconClass}></i>
                 )}
-                <p>{skills.skillName}</p>
+                <p>{skill.name}</p>
               </li>
             );
           })}

@@ -1,0 +1,38 @@
+.hob-icons {
+  list-style: none;
+  font-size: 4rem;
+  margin-bottom: 0px;
+  margin-top: 10px;
+  /* text-align: center; */
+}
+
+.hobby-inline {
+  display: inline-block;
+  margin-right: 8%;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.hobby-inline > i {
+  color: #868e96;
+}
+
+.hobby-inline > i:hover {
+  color: #437fc7;
+}
+.hobby-inline > p {
+  color: #868e96;
+  font-size: 15px;
+}
+.hobby-inline > i:hover ~ p{
+  color: #437fc7;
+}
+
+.hobbies-main {
+  display: flex;
+}
+
+.hobbies-main > * {
+  flex: 1;
+  margin-bottom: 30px;
+}
