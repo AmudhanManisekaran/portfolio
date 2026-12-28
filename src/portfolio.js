@@ -4,7 +4,7 @@ const greeting = {
   /* Your Summary And Greeting Section */
   username: "Amudhan Manisekaran",
   title: "Hello, I'm Amudhan",
-  subTitle: emoji("Software Engineer II at Indeed"),
+  subTitle: emoji("Senior Software Engineer at Indeed"),
   sub2: emoji("5+ years of experience architecting high-scale distributed systems, AI/LLM pipelines, and analytics."),
   resumeLink: "https://drive.google.com/file/d/1ckW_eQ1seubxXgnvpNbUHEYH5d5AwX6Y/view?usp=sharing"
 };
@@ -32,14 +32,12 @@ const skillsSection = {
     { skillName: "Java", fontAwesomeClassname: "fab fa-java" },
     { skillName: "Python", fontAwesomeClassname: "fab fa-python" },
     { skillName: "JavaScript", fontAwesomeClassname: "fab fa-js" },
-    { skillName: "TypeScript", icon: require("./assets/icons/typescript.svg") },
     { skillName: "React", fontAwesomeClassname: "fab fa-react" },
     { skillName: "Node.js", fontAwesomeClassname: "fab fa-node-js" },
     { skillName: "Spring Boot", icon: require("./assets/icons/springboot.svg") },
     { skillName: "MongoDB", icon: require("./assets/icons/mongodb.svg") },
     { skillName: "AWS", fontAwesomeClassname: "fab fa-aws" },
-    { skillName: "Docker", fontAwesomeClassname: "fab fa-docker" },
-    { skillName: "Kubernetes", icon: require("./assets/icons/kubernetes.svg") }
+    { skillName: "AI / LLM", fontAwesomeClassname: "fas fa-robot" }
   ]
 };
 
@@ -84,7 +82,8 @@ const workExperiences = {
     {
       role: "Software Engineer II",
       company: "Indeed",
-      companylogo: require("./assets/images/indeedLogo.png"),
+      companylogo: require("./assets/images/glassdoorLogo.png"),
+      bannerColor: "#02a264", // Optional; defaults to the main color of the logo
       date: "Apr 2024 - Present",
       desc: "Glassdoor team",
       descBullets: [
@@ -190,7 +189,6 @@ const achievementSection = {
 
 const bigProjects = {
   title: "Hobbies",
-  subtitle: "What I do to refresh and rejuvenate?",
   hobbiesList: [
     {
       hobbyName: "tennis",
