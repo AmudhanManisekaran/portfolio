@@ -1,31 +1,23 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "5ece4ec0dda17118bd2813c038ce84fe",
+    "revision": "a50766d8618801f820e3e1a8ccadffa0",
     "url": "/portfolio/index.html"
   },
   {
-    "revision": "1b188f0125d5995bebe3",
-    "url": "/portfolio/static/css/3.3a26ebde.chunk.css"
+    "revision": "ce5fc5606d4dffcd81b8",
+    "url": "/portfolio/static/css/main.8c46e345.chunk.css"
   },
   {
-    "revision": "40ae8b6078d378049d00",
-    "url": "/portfolio/static/css/main.a3876a71.chunk.css"
+    "revision": "a345df520c41578d41b8",
+    "url": "/portfolio/static/js/2.f4017b35.chunk.js"
   },
   {
-    "revision": "8603c40fdbc1d8fe06d4",
-    "url": "/portfolio/static/js/2.428309ae.chunk.js"
+    "revision": "ce5fc5606d4dffcd81b8",
+    "url": "/portfolio/static/js/main.f46d9085.chunk.js"
   },
   {
-    "revision": "1b188f0125d5995bebe3",
-    "url": "/portfolio/static/js/3.d85c2115.chunk.js"
-  },
-  {
-    "revision": "40ae8b6078d378049d00",
-    "url": "/portfolio/static/js/main.fce70465.chunk.js"
-  },
-  {
-    "revision": "089390a6d748326f3b5b",
-    "url": "/portfolio/static/js/runtime-main.700ca1d7.js"
+    "revision": "abba2614ad32ac74d85b",
+    "url": "/portfolio/static/js/runtime-main.2cc18ca6.js"
   },
   {
     "revision": "21f233e19402cc4a66866a7f31191f0d",
@@ -44,20 +36,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/portfolio/static/media/aesLogo.13f065c0.png"
   },
   {
-    "revision": "da4144c4bb2563afd53a3f6f8b80ffc3",
-    "url": "/portfolio/static/media/aicopLogo.da4144c4.png"
-  },
-  {
     "revision": "baa352d6e1c2c79a97e7284fc2f65ab4",
     "url": "/portfolio/static/media/asuLogo.baa352d6.png"
-  },
-  {
-    "revision": "778b8185e1bfac5619220ac3759b41ca",
-    "url": "/portfolio/static/media/awsLogo.778b8185.png"
-  },
-  {
-    "revision": "074139b4be8a3ffbbb11ae5be826a99c",
-    "url": "/portfolio/static/media/codezillaLogo.074139b4.png"
   },
   {
     "revision": "33da6958cdc2dbb743822a820ed39b69",
@@ -68,28 +48,24 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/portfolio/static/media/developerImage.1c441f9e.png"
   },
   {
-    "revision": "8007472b9bf60c0ac2718668a5ed6347",
-    "url": "/portfolio/static/media/expenseLogo.8007472b.png"
-  },
-  {
     "revision": "8ddf76a14a2e3ad3ba62b46d49a75a74",
     "url": "/portfolio/static/media/facebookLogo.8ddf76a1.png"
+  },
+  {
+    "revision": "5f92ae9ea9680a1f01463a09566f67fa",
+    "url": "/portfolio/static/media/glassdoorLogo.5f92ae9e.png"
   },
   {
     "revision": "3ece56f59af16dd1fce372457b330b1d",
     "url": "/portfolio/static/media/indeedLogo.3ece56f5.png"
   },
   {
-    "revision": "9c2452ee4581f1e948af6761f8e9c196",
-    "url": "/portfolio/static/media/mathubLogo.9c2452ee.png"
+    "revision": "6212cfc762500f22443465de26bd690a",
+    "url": "/portfolio/static/media/mongodb.6212cfc7.svg"
   },
   {
     "revision": "64b22d6b7364180c6f773c1eff0521f4",
     "url": "/portfolio/static/media/opphackLogo.64b22d6b.png"
-  },
-  {
-    "revision": "4eb192285e63cee033ecf488ed254d86",
-    "url": "/portfolio/static/media/opphackLogo2.4eb19228.png"
   },
   {
     "revision": "315ed8e8e28e9ecb61aee7d098205672",
@@ -102,5 +78,9 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "209d5dc936f8399a0c9c00973092438f",
     "url": "/portfolio/static/media/skillsImage.209d5dc9.png"
+  },
+  {
+    "revision": "c17dff1794e11f46d076c316a1f95bfa",
+    "url": "/portfolio/static/media/springboot.c17dff17.svg"
   }
 ]);
